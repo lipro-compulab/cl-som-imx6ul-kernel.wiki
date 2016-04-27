@@ -1,0 +1,1 @@
+Welcome to the Linux kernel for the CompuLab i.MX6UL SOM!
